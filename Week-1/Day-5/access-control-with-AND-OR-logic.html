@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+  <body>
+    <h1 id="heading">Access Test</h1>
+    <button onclick="checkAccess(true, false)">Check Access</button>
+    <script>
+      let heading = document.getElementById("heading");
+      function checkAccess(isAdmin, isMember) {
+        if (isAdmin || isMember) {
+          heading.textContent = "Access Granted";
+        } else {
+          heading.textContent = "Access Denied";
+        }
+      }
+    </script>
+  </body>
+</html>
